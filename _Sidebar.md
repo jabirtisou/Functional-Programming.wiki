@@ -7,4 +7,4 @@
 
 # Week 2
 [Logboek](https://github.com/jabirtisou/Functional-Programming/wiki/Logboek-Week-2)<br/>
-[BigMacIndex](https://github.com/jabirtisou/Functional-Programming/wiki/Logboek-Week-1)
+[BigMacIndex](https://github.com/jabirtisou/Functional-Programming/wiki/BigMacIndex)
