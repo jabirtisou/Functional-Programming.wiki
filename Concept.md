@@ -15,3 +15,5 @@ Van
 Naar 
 ```js
 "Op welke verdieping van het TTH studeer je het liefst?": 3```
+
+Ik wil de antwoorden die een cijfer bevatten veranderen van een String naar een INT.
