@@ -1,1 +1,4 @@
-Leerdoelen
+Het doel van het vak Functional Programming is om te leren om te gaan werken met Datasets met behulp van Javascript. Hoe je de dataset kan inladen en uiteindelijk het te gaan cleanen met behulp van Functions(). De dataset die ik heb gebruikt in de eerste week komt af van een Enquête die we met alle studenten hebben ingevuld. Om zulke datasets uiteindelijk te kunnen visualiseren met D3.js is het belangrijk om het te gaan cleanen. Er zullen onregelmatige dingen voorkomen zoals lege antwoorden, wel of geen hoofdletter of bij een specifieke antwoord een cijfer maar soms woorden met een cijfer gemixt. Door middel van cleanen moet er consistente antwoorden uit komen zodat het makkelijker is om de antwoorden af te lezen met JS.
+
+![Image](https://www.educative.io/v2api/editorpage/5140733616455680/image/4996381460135936)
+
